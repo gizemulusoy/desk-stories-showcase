@@ -141,13 +141,20 @@ python tools/make_sprites.py
 python tools/make_music.py
 ```
 
-## Development
+## My role
 
-Desk Stories is an **AI-assisted project developed with [Claude](https://www.anthropic.com/claude)** (Anthropic).
+**Gizem Ulusoy** — game designer and project lead
 
-I lead the creative side of the project: the game concept, story and characters, level and mechanic design, and the overall creative direction. Most of the code and the placeholder assets were written by Claude under my direction; I define what gets built, review and playtest every version, and decide what changes.
+Desk Stories is an **AI-assisted project developed with [Claude](https://www.anthropic.com/claude)** (Anthropic). I led the whole development process end to end, working with Claude as my implementation partner:
 
-— **Gizem Ulusoy**, creative director
+- **Game design:** the concept, core loop and mechanics (organizing, drawers, keep / archive / trash decisions, cleaning, stations, My Desk secrets), scoring and progression, badges and collections.
+- **Story and level design:** the characters, the story across the desks, and what each desk contains and teaches the player.
+- **Creative and art direction:** the 3/4 desk angle, color palette, UI style, effects and the overall tone of the game.
+- **Product and project management:** setting priorities and scope, breaking the work into versions, and deciding what to build next and what to cut.
+- **Playtesting and iteration:** playing every version, finding what felt wrong (items not sitting in containers, cleaning that made no sense, drawers that didn't match the desk) and turning it into concrete changes.
+- **Release management:** versioning and tagging releases, localization (English with a Turkish option), and Windows and macOS builds for playtesters.
+
+Claude wrote most of the code, tools and placeholder assets based on my designs and feedback. I reviewed and tested every change, and every design decision in the game is mine.
 
 ## Roadmap
 
